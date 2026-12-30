@@ -1,3 +1,3 @@
 User-agent: *
 Disallow:
-# Preview noindex pada tiap HTML; jangan indeks sampai review klinis dan domain final.
+Sitemap: https://marzuki46.github.io/Dokter-Anak-Samarinda/sitemap.xml
