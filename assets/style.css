@@ -63,3 +63,7 @@ button:disabled{opacity:.6;cursor:not-allowed}
 @media(max-width:700px){.chat-widget{right:14px;bottom:max(14px,env(safe-area-inset-bottom))}.chat-launcher{min-height:48px;padding:11px 16px;font-size:.87rem}}
 @media(max-width:560px){.chat-panel{position:fixed;left:10px;right:10px;bottom:calc(74px + env(safe-area-inset-bottom));width:auto;max-height:calc(100vh - 96px);max-height:calc(100dvh - 96px);border-radius:18px}.chat-head{padding:12px 13px}.chat-body{padding:14px 12px 10px}.chat-form{padding:11px 12px 10px}.chat-send{padding:10px 13px}}
 @media(prefers-reduced-motion:reduce){.chat-panel{animation:none}}
+/* Foto profil dokter yang diberikan pengelola: tampil utuh persegi, tidak dipotong. */
+.profile-photo{width:100%;max-width:400px;justify-self:end}
+.profile-photo img{aspect-ratio:1/1}
+.doctor-grid .profile-photo{justify-self:start}
