@@ -31,8 +31,7 @@
   const setOpen = (open, moveFocus) => {
     panel.hidden = !open;
     launcher.setAttribute("aria-expanded", String(open));
-    widget.classList.toggle("is-open", open);
-    if (open) autoSize(); else clearError();
+    if (open) { if (input.value) autoSize(); } else clearError();
     if (moveFocus) (open ? input : launcher).focus();
   };
 
